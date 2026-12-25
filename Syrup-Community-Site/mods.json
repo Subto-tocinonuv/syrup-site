@@ -1,0 +1,22 @@
+[
+  {
+    "id": "999-tb",
+    "name": "999 TB",
+    "description": "Aumenta el espacio disponible para guardar progreso.",
+    "version": "1.0.0",
+    "author": "Syrup",
+    "category": "Guardado",
+    "game": "Untangle The Internet Demo",
+    "file": "downloads/Untangle-999TB.syrup"
+  },
+  {
+    "id": "sector-hotkeys",
+    "name": "Sector Hotkeys",
+    "description": "Usa Alt + 1 a 5 para rellenar los sectores S1 a S5.",
+    "version": "1.0.0",
+    "author": "Syrup",
+    "category": "Controles",
+    "game": "Untangle The Internet Demo",
+    "file": "downloads/Untangle-Sector-Hotkeys.syrup"
+  }
+]
