@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101611">
+  <title>Syrup Mods</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#inicio"><span class="brand-mark">S</span><span>SYRUP<small>MODS</small></span></a>
+    <nav><a href="#mods">Mods</a><a href="#comunidad">Comunidad</a><a class="nav-download" href="#installer">Installer</a></nav>
+  </header>
+
+  <main id="inicio">
+    <section class="hero">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="pulse"></span> MODS PARA UNTANGLE THE INTERNET</div>
+        <h1>Tu juego.<br><em>Tus mods.</em></h1>
+        <p>Busca mods de la comunidad, mira qué hacen y bájalos en un clic.</p>
+        <a class="button primary" href="#mods">Ver mods <span>↓</span></a>
+      </div>
+      <div class="hero-card"><div class="orb">S</div><div class="hero-card-label">SYRUP BETA</div><div class="hero-version">0.0.1.0</div><div class="hero-line"></div><div class="hero-caption">Hecho para jugar a tu manera.</div></div>
+      <div class="hero-glow"></div>
+    </section>
+
+    <section class="mods-section" id="mods">
+      <div class="section-heading"><div><div class="eyebrow">CATÁLOGO</div><h2>Mods</h2></div><span class="count" id="mod-count">Cargando…</span></div>
+      <div class="toolbar"><label class="search"><span>⌕</span><input id="search" type="search" placeholder="Buscar mods…" autocomplete="off"></label><span class="filter-note">Compatibles con la demo</span></div>
+      <div class="mod-grid" id="mod-grid" aria-live="polite"></div>
+      <p class="empty hidden" id="empty">No encontré mods con ese nombre.</p>
+    </section>
+
+    <section class="installer" id="installer"><div class="installer-icon">↓</div><div><div class="eyebrow">SYRUP LOADER</div><h2>El installer viene después</h2><p>La beta actual es <b>0.0.1.0</b>. El installer se añadirá cuando terminemos esta beta.</p></div><span class="coming">EN PREPARACIÓN</span></section>
+
+    <section class="community" id="comunidad"><div><div class="eyebrow">HECHO ENTRE TODOS</div><h2>¿Creaste un mod?</h2><p>La comunidad podrá proponer mods para el catálogo. Cada propuesta se revisará antes de aparecer en la web.</p></div><div class="community-step"><span>01</span><p>Prepara tu mod como archivo <code>.syrup</code>.</p><span>02</span><p>Añade <code>version=x.x.x.x</code> e <code>icon.png</code>.</p><span>03</span><p>Envía la propuesta para revisión y publicación.</p></div></section>
+  </main>
+  <footer><span class="brand small-brand"><span class="brand-mark">S</span><span>SYRUP</span></span><span>Proyecto comunitario · Untangle The Internet Demo</span></footer>
+  <div class="toast" id="version-toast" role="alert" aria-live="assertive"></div>
+  <script src="app.js"></script>
+</body>
+</html>

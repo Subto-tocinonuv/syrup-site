@@ -1,0 +1,24 @@
+{
+  "current": {
+    "gameVersion": "0.4.15",
+    "syrupVersion": "0.0.1.0"
+  },
+  "mods": {
+    "999-tb": [
+      {
+        "version": "1.0.0.0",
+        "gameVersion": "0.4.15",
+        "syrupVersion": "0.0.1.0",
+        "file": "downloads/Untangle-999TB-1.0.0.0.syrup"
+      }
+    ],
+    "sector-hotkeys": [
+      {
+        "version": "1.0.0.0",
+        "gameVersion": "0.4.15",
+        "syrupVersion": "0.0.1.0",
+        "file": "downloads/Untangle-Sector-Hotkeys-1.0.0.0.syrup"
+      }
+    ]
+  }
+}
